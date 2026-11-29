@@ -9,37 +9,42 @@
     <td width="33%"><a href="config/walls/4394921-3800929667.jpg"><img src="config/walls/4394921-3800929667.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/abandoned2.png"><img src="config/walls/abandoned2.png"></a></td>
+    <td width="33%"><a href="config/walls/abandoned.png"><img src="config/walls/abandoned.png"></a></td>
     <td width="33%"><a href="config/walls/a_bird_flying_over_a_mountain.jpg"><img src="config/walls/a_bird_flying_over_a_mountain.jpg"></a></td>
+  </tr>
+  <tr>
     <td width="33%"><a href="config/walls/a_black_and_white_logo.png"><img src="config/walls/a_black_and_white_logo.png"></a></td>
     <td width="33%"><a href="config/walls/a_black_and_white_photo_of_clouds.jpg"><img src="config/walls/a_black_and_white_photo_of_clouds.jpg"></a></td>
+    <td width="33%"><a href="config/walls/a_black_and_white_picture_of_mountains_and_trees.png"><img src="config/walls/a_black_and_white_picture_of_mountains_and_trees.png"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/a_black_and_white_picture_of_mountains_and_trees.png"><img src="config/walls/a_black_and_white_picture_of_mountains_and_trees.png"></a></td>
     <td width="33%"><a href="config/walls/a_black_background_with_white_dots.png"><img src="config/walls/a_black_background_with_white_dots.png"></a></td>
     <td width="33%"><a href="config/walls/a_black_sand_with_white_foamy_waves.png"><img src="config/walls/a_black_sand_with_white_foamy_waves.png"></a></td>
+    <td width="33%"><a href="config/walls/a_blue_and_grey_background.png"><img src="config/walls/a_blue_and_grey_background.png"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/a_blue_and_grey_background.png"><img src="config/walls/a_blue_and_grey_background.png"></a></td>
     <td width="33%"><a href="config/walls/abstract.png"><img src="config/walls/abstract.png"></a></td>
     <td width="33%"><a href="config/walls/abstract-swirls-green.png"><img src="config/walls/abstract-swirls-green.png"></a></td>
+    <td width="33%"><a href="config/walls/abstract-swirls.png"><img src="config/walls/abstract-swirls.png"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/abstract-swirls.png"><img src="config/walls/abstract-swirls.png"></a></td>
     <td width="33%"><a href="config/walls/a_building_with_many_square_windows.jpg"><img src="config/walls/a_building_with_many_square_windows.jpg"></a></td>
     <td width="33%"><a href="config/walls/a-city-at-night-with-lights.jpg"><img src="config/walls/a-city-at-night-with-lights.jpg"></a></td>
+    <td width="33%"><a href="config/walls/a_foggy_forest_with_trees_01.jpg"><img src="config/walls/a_foggy_forest_with_trees_01.jpg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/a_foggy_forest_with_trees_01.jpg"><img src="config/walls/a_foggy_forest_with_trees_01.jpg"></a></td>
     <td width="33%"><a href="config/walls/a_lake_surrounded_by_mountains.jpg"><img src="config/walls/a_lake_surrounded_by_mountains.jpg"></a></td>
     <td width="33%"><a href="config/walls/a_moon_in_the_sky_above_mountains.jpg"><img src="config/walls/a_moon_in_the_sky_above_mountains.jpg"></a></td>
+    <td width="33%"><a href="config/walls/a_mountain_with_snow_on_it.jpeg"><img src="config/walls/a_mountain_with_snow_on_it.jpeg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/a_mountain_with_snow_on_it.jpeg"><img src="config/walls/a_mountain_with_snow_on_it.jpeg"></a></td>
     <td width="33%"><a href="config/walls/a_mountain_with_snow_on_it.jpg"><img src="config/walls/a_mountain_with_snow_on_it.jpg"></a></td>
     <td width="33%"><a href="config/walls/a_painting_of_a_man_with_a_dripping_face.jpg"><img src="config/walls/a_painting_of_a_man_with_a_dripping_face.jpg"></a></td>
+    <td width="33%"><a href="config/walls/a-path-in-a-forest.png"><img src="config/walls/a-path-in-a-forest.png"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/a-path-in-a-forest.png"><img src="config/walls/a-path-in-a-forest.png"></a></td>
+    <td width="33%"><a href="config/walls/aristotle.jpg"><img src="config/walls/aristotle.jpg"></a></td>
     <td width="33%"><a href="config/walls/a_rocky_beach_with_waves_crashing_on_the_shore.png"><img src="config/walls/a_rocky_beach_with_waves_crashing_on_the_shore.png"></a></td>
     <td width="33%"><a href="config/walls/art002e009284~large.jpg"><img src="config/walls/art002e009284~large.jpg"></a></td>
   </tr>
@@ -89,42 +94,47 @@
     <td width="33%"><a href="config/walls/CatAtPlay-Henriette Ronner Knip.jpg"><img src="config/walls/CatAtPlay-Henriette Ronner Knip.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/cathedral.png"><img src="config/walls/cathedral.png"></a></td>
     <td width="33%"><a href="config/walls/catppuccinfish.jpg"><img src="config/walls/catppuccinfish.jpg"></a></td>
     <td width="33%"><a href="config/walls/catppuccin.png"><img src="config/walls/catppuccin.png"></a></td>
-    <td width="33%"><a href="config/walls/chessboardempty.png"><img src="config/walls/chessboardempty.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/chessboardempty.png"><img src="config/walls/chessboardempty.png"></a></td>
     <td width="33%"><a href="config/walls/chessboard.png"><img src="config/walls/chessboard.png"></a></td>
     <td width="33%"><a href="config/walls/city1cat.png"><img src="config/walls/city1cat.png"></a></td>
-    <td width="33%"><a href="config/walls/city1.jpg"><img src="config/walls/city1.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/city1.jpg"><img src="config/walls/city1.jpg"></a></td>
     <td width="33%"><a href="config/walls/city1mono.png"><img src="config/walls/city1mono.png"></a></td>
     <td width="33%"><a href="config/walls/city1nord.png"><img src="config/walls/city1nord.png"></a></td>
-    <td width="33%"><a href="config/walls/clay-banks-u27Rrbs9Dwc-unsplash.jpg"><img src="config/walls/clay-banks-u27Rrbs9Dwc-unsplash.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/clay-banks-u27Rrbs9Dwc-unsplash.jpg"><img src="config/walls/clay-banks-u27Rrbs9Dwc-unsplash.jpg"></a></td>
     <td width="33%"><a href="config/walls/cobweb.jpg"><img src="config/walls/cobweb.jpg"></a></td>
     <td width="33%"><a href="config/walls/commandingThesunToStandStill.png"><img src="config/walls/commandingThesunToStandStill.png"></a></td>
-    <td width="33%"><a href="config/walls/daniel-leone-v7daTKlZzaw-unsplash.jpg"><img src="config/walls/daniel-leone-v7daTKlZzaw-unsplash.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/coolingtowers.jpeg"><img src="config/walls/coolingtowers.jpeg"></a></td>
+    <td width="33%"><a href="config/walls/daniel-leone-v7daTKlZzaw-unsplash.jpg"><img src="config/walls/daniel-leone-v7daTKlZzaw-unsplash.jpg"></a></td>
     <td width="33%"><a href="config/walls/DarkGreySolid.png"><img src="config/walls/DarkGreySolid.png"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="config/walls/darkruins.png"><img src="config/walls/darkruins.png"></a></td>
     <td width="33%"><a href="config/walls/dark-waves.png"><img src="config/walls/dark-waves.png"></a></td>
     <td width="33%"><a href="config/walls/ddg_1774602436557979119.png"><img src="config/walls/ddg_1774602436557979119.png"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/ddg_1774643182329880408.jpg"><img src="config/walls/ddg_1774643182329880408.jpg"></a></td>
     <td width="33%"><a href="config/walls/ddg_1775598803350720201.jpg"><img src="config/walls/ddg_1775598803350720201.jpg"></a></td>
     <td width="33%"><a href="config/walls/ddg_1775847870758437579.jpg"><img src="config/walls/ddg_1775847870758437579.jpg"></a></td>
+    <td width="33%"><a href="config/walls/ddg_1775900995808972286.jpg"><img src="config/walls/ddg_1775900995808972286.jpg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/ddg_1775900995808972286.jpg"><img src="config/walls/ddg_1775900995808972286.jpg"></a></td>
     <td width="33%"><a href="config/walls/ddg_1776100455582483901.jpg"><img src="config/walls/ddg_1776100455582483901.jpg"></a></td>
     <td width="33%"><a href="config/walls/ddg_1776100455990583775.jpg"><img src="config/walls/ddg_1776100455990583775.jpg"></a></td>
+    <td width="33%"><a href="config/walls/ddg_1776100457017603321.jpg"><img src="config/walls/ddg_1776100457017603321.jpg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/ddg_1776100457017603321.jpg"><img src="config/walls/ddg_1776100457017603321.jpg"></a></td>
+    <td width="33%"><a href="config/walls/DestructionOfPompeii.jpg"><img src="config/walls/DestructionOfPompeii.jpg"></a></td>
     <td width="33%"><a href="config/walls/ds3abysswatcherarena.jpg"><img src="config/walls/ds3abysswatcherarena.jpg"></a></td>
     <td width="33%"><a href="config/walls/ds3gaelarena.jpg"><img src="config/walls/ds3gaelarena.jpg"></a></td>
   </tr>
@@ -191,22 +201,27 @@
   <tr>
     <td width="33%"><a href="config/walls/image0.png"><img src="config/walls/image0.png"></a></td>
     <td width="33%"><a href="config/walls/image.png"><img src="config/walls/image.png"></a></td>
-    <td width="33%"><a href="config/walls/IvMjgUr.png"><img src="config/walls/IvMjgUr.png"></a></td>
+    <td width="33%"><a href="config/walls/industrial.jpg"><img src="config/walls/industrial.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/IvMjgUr.png"><img src="config/walls/IvMjgUr.png"></a></td>
     <td width="33%"><a href="config/walls/Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg"><img src="config/walls/Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg"></a></td>
+    <td width="33%"><a href="config/walls/jesusandpeter.jpg"><img src="config/walls/jesusandpeter.jpg"></a></td>
+  </tr>
+  <tr>
     <td width="33%"><a href="config/walls/jms-kFHz9Xh3PPU-unsplash.jpg"><img src="config/walls/jms-kFHz9Xh3PPU-unsplash.jpg"></a></td>
     <td width="33%"><a href="config/walls/john-towner-3Kv48NS4WUU-unsplash.jpg"><img src="config/walls/john-towner-3Kv48NS4WUU-unsplash.jpg"></a></td>
+    <td width="33%"><a href="config/walls/JosefThoma2.Jpeg"><img src="config/walls/JosefThoma2.Jpeg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/JosefThoma2.Jpeg"><img src="config/walls/JosefThoma2.Jpeg"></a></td>
     <td width="33%"><a href="config/walls/jupiter2.jpg"><img src="config/walls/jupiter2.jpg"></a></td>
     <td width="33%"><a href="config/walls/jupiter3.jpg"><img src="config/walls/jupiter3.jpg"></a></td>
+    <td width="33%"><a href="config/walls/jupiter.jpg"><img src="config/walls/jupiter.jpg"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="config/walls/jupiter.jpg"><img src="config/walls/jupiter.jpg"></a></td>
     <td width="33%"><a href="config/walls/kanagawahole.png"><img src="config/walls/kanagawahole.png"></a></td>
     <td width="33%"><a href="config/walls/Keelmen_Heaving_in_Coals_by_Moonlight.jpg"><img src="config/walls/Keelmen_Heaving_in_Coals_by_Moonlight.jpg"></a></td>
+    <td width="33%"><a href="config/walls/kirovsky.jpg"><img src="config/walls/kirovsky.jpg"></a></td>
   </tr>
   <tr>
     <td width="33%"><a href="config/walls/l_ash09_big.png"><img src="config/walls/l_ash09_big.png"></a></td>
@@ -216,6 +231,11 @@
   <tr>
     <td width="33%"><a href="config/walls/linuxwallpaper.png"><img src="config/walls/linuxwallpaper.png"></a></td>
     <td width="33%"><a href="config/walls/LpUcwjZ.jpg"><img src="config/walls/LpUcwjZ.jpg"></a></td>
+    <td width="33%"><a href="config/walls/lxqtwallpaper2.png"><img src="config/walls/lxqtwallpaper2.png"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="config/walls/lxqtwallpaper3.jpg"><img src="config/walls/lxqtwallpaper3.jpg"></a></td>
+    <td width="33%"><a href="config/walls/lxqtwallpaper.png"><img src="config/walls/lxqtwallpaper.png"></a></td>
     <td width="33%"><a href="config/walls/manga-hands.png"><img src="config/walls/manga-hands.png"></a></td>
   </tr>
   <tr>
@@ -266,20 +286,25 @@
   <tr>
     <td width="33%"><a href="config/walls/mountain.png"><img src="config/walls/mountain.png"></a></td>
     <td width="33%"><a href="config/walls/namelesskingarena.jpg"><img src="config/walls/namelesskingarena.jpg"></a></td>
-    <td width="33%"><a href="config/walls/neon-forest.png"><img src="config/walls/neon-forest.png"></a></td>
+    <td width="33%"><a href="config/walls/nature.jpg"><img src="config/walls/nature.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/neon-forest.png"><img src="config/walls/neon-forest.png"></a></td>
     <td width="33%"><a href="config/walls/night-7680x4320-mountains-landscape-dark-minimal-4k-8k-13109.png"><img src="config/walls/night-7680x4320-mountains-landscape-dark-minimal-4k-8k-13109.png"></a></td>
     <td width="33%"><a href="config/walls/nordhole.png"><img src="config/walls/nordhole.png"></a></td>
-    <td width="33%"><a href="config/walls/OBLO.jpg"><img src="config/walls/OBLO.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/OBLO.jpg"><img src="config/walls/OBLO.jpg"></a></td>
     <td width="33%"><a href="config/walls/ocean.png"><img src="config/walls/ocean.png"></a></td>
     <td width="33%"><a href="config/walls/oilfields.png"><img src="config/walls/oilfields.png"></a></td>
-    <td width="33%"><a href="config/walls/pexels-stywo.jpg"><img src="config/walls/pexels-stywo.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/pandemonium.JPG"><img src="config/walls/pandemonium.JPG"></a></td>
+    <td width="33%"><a href="config/walls/pexels-stywo.jpg"><img src="config/walls/pexels-stywo.jpg"></a></td>
     <td width="33%"><a href="config/walls/picture.png"><img src="config/walls/picture.png"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="config/walls/pillar.png"><img src="config/walls/pillar.png"></a></td>
     <td width="33%"><a href="config/walls/pine.png"><img src="config/walls/pine.png"></a></td>
     <td width="33%"><a href="config/walls/PitchBlackScreen.png"><img src="config/walls/PitchBlackScreen.png"></a></td>
   </tr>
@@ -314,105 +339,116 @@
     <td width="33%"><a href="config/walls/Schwarzes-Loch.jpg"><img src="config/walls/Schwarzes-Loch.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sea.png"><img src="config/walls/sea.png"></a></td>
     <td width="33%"><a href="config/walls/Search_1774464511.jpg"><img src="config/walls/Search_1774464511.jpg"></a></td>
     <td width="33%"><a href="config/walls/sebastianPether-RiverScene.jpg"><img src="config/walls/sebastianPether-RiverScene.jpg"></a></td>
-    <td width="33%"><a href="config/walls/sepia10.png"><img src="config/walls/sepia10.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia10.png"><img src="config/walls/sepia10.png"></a></td>
     <td width="33%"><a href="config/walls/sepia11.png"><img src="config/walls/sepia11.png"></a></td>
     <td width="33%"><a href="config/walls/sepia12.png"><img src="config/walls/sepia12.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia13.png"><img src="config/walls/sepia13.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia13.png"><img src="config/walls/sepia13.png"></a></td>
     <td width="33%"><a href="config/walls/sepia14.png"><img src="config/walls/sepia14.png"></a></td>
     <td width="33%"><a href="config/walls/sepia15.png"><img src="config/walls/sepia15.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia16.png"><img src="config/walls/sepia16.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia16.png"><img src="config/walls/sepia16.png"></a></td>
     <td width="33%"><a href="config/walls/sepia17.png"><img src="config/walls/sepia17.png"></a></td>
     <td width="33%"><a href="config/walls/sepia18.png"><img src="config/walls/sepia18.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia19.png"><img src="config/walls/sepia19.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia19.png"><img src="config/walls/sepia19.png"></a></td>
     <td width="33%"><a href="config/walls/sepia20.png"><img src="config/walls/sepia20.png"></a></td>
     <td width="33%"><a href="config/walls/sepia21.png"><img src="config/walls/sepia21.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia2.png"><img src="config/walls/sepia2.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia2.png"><img src="config/walls/sepia2.png"></a></td>
     <td width="33%"><a href="config/walls/sepia3.png"><img src="config/walls/sepia3.png"></a></td>
     <td width="33%"><a href="config/walls/sepia4.png"><img src="config/walls/sepia4.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia5.png"><img src="config/walls/sepia5.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia5.png"><img src="config/walls/sepia5.png"></a></td>
     <td width="33%"><a href="config/walls/sepia6.png"><img src="config/walls/sepia6.png"></a></td>
     <td width="33%"><a href="config/walls/sepia7.png"><img src="config/walls/sepia7.png"></a></td>
-    <td width="33%"><a href="config/walls/sepia8.png"><img src="config/walls/sepia8.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/sepia8.png"><img src="config/walls/sepia8.png"></a></td>
     <td width="33%"><a href="config/walls/sepia9.png"><img src="config/walls/sepia9.png"></a></td>
     <td width="33%"><a href="config/walls/sepia.png"><img src="config/walls/sepia.png"></a></td>
-    <td width="33%"><a href="config/walls/shougan_castle.png"><img src="config/walls/shougan_castle.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/shougan_castle.png"><img src="config/walls/shougan_castle.png"></a></td>
     <td width="33%"><a href="config/walls/signalis.png"><img src="config/walls/signalis.png"></a></td>
     <td width="33%"><a href="config/walls/snowy-map.png"><img src="config/walls/snowy-map.png"></a></td>
-    <td width="33%"><a href="config/walls/soft-rose.png"><img src="config/walls/soft-rose.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/soft-rose.png"><img src="config/walls/soft-rose.png"></a></td>
     <td width="33%"><a href="config/walls/solidgrey.png"><img src="config/walls/solidgrey.png"></a></td>
     <td width="33%"><a href="config/walls/some-signalis-inspired-wallpapers-v0-y966o9m0vmsd1.png"><img src="config/walls/some-signalis-inspired-wallpapers-v0-y966o9m0vmsd1.png"></a></td>
-    <td width="33%"><a href="config/walls/streetpost.jpg"><img src="config/walls/streetpost.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/streetpost.jpg"><img src="config/walls/streetpost.jpg"></a></td>
     <td width="33%"><a href="config/walls/swizterland-village.jpg"><img src="config/walls/swizterland-village.jpg"></a></td>
     <td width="33%"><a href="config/walls/TheCourseOfEmpire2.jpg"><img src="config/walls/TheCourseOfEmpire2.jpg"></a></td>
-    <td width="33%"><a href="config/walls/TheCourseOfEmpireArcadian.jpeg"><img src="config/walls/TheCourseOfEmpireArcadian.jpeg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/TheCourseOfEmpireArcadian.jpeg"><img src="config/walls/TheCourseOfEmpireArcadian.jpeg"></a></td>
     <td width="33%"><a href="config/walls/TheCourseOfEmpireDesolation.jpeg"><img src="config/walls/TheCourseOfEmpireDesolation.jpeg"></a></td>
     <td width="33%"><a href="config/walls/TheCourseOfEmpireDestruction.jpg"><img src="config/walls/TheCourseOfEmpireDestruction.jpg"></a></td>
-    <td width="33%"><a href="config/walls/thevoyageoflifeoldage.jpeg"><img src="config/walls/thevoyageoflifeoldage.jpeg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/thevoyageoflifeoldage.jpeg"><img src="config/walls/thevoyageoflifeoldage.jpeg"></a></td>
     <td width="33%"><a href="config/walls/thumb-1920-563119.jpg"><img src="config/walls/thumb-1920-563119.jpg"></a></td>
     <td width="33%"><a href="config/walls/tornado.jpg"><img src="config/walls/tornado.jpg"></a></td>
-    <td width="33%"><a href="config/walls/towashi.jpg"><img src="config/walls/towashi.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/towashi.jpg"><img src="config/walls/towashi.jpg"></a></td>
     <td width="33%"><a href="config/walls/treeblue.jpg"><img src="config/walls/treeblue.jpg"></a></td>
     <td width="33%"><a href="config/walls/treedark.jpg"><img src="config/walls/treedark.jpg"></a></td>
-    <td width="33%"><a href="config/walls/treegruv.jpg"><img src="config/walls/treegruv.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/treegruv.jpg"><img src="config/walls/treegruv.jpg"></a></td>
     <td width="33%"><a href="config/walls/tree.jpg"><img src="config/walls/tree.jpg"></a></td>
     <td width="33%"><a href="config/walls/tslamcold.png"><img src="config/walls/tslamcold.png"></a></td>
-    <td width="33%"><a href="config/walls/tslam.png"><img src="config/walls/tslam.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/tslam.png"><img src="config/walls/tslam.png"></a></td>
     <td width="33%"><a href="config/walls/tyler-lastovich-ddLiNMqWAOM-unsplash.jpg"><img src="config/walls/tyler-lastovich-ddLiNMqWAOM-unsplash.jpg"></a></td>
     <td width="33%"><a href="config/walls/ursa-major-ursa-minor-constellations.jpg"><img src="config/walls/ursa-major-ursa-minor-constellations.jpg"></a></td>
-    <td width="33%"><a href="config/walls/ursa-major-ursa-minor.jpg"><img src="config/walls/ursa-major-ursa-minor.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/ursa-major-ursa-minor.jpg"><img src="config/walls/ursa-major-ursa-minor.jpg"></a></td>
     <td width="33%"><a href="config/walls/valley.jpg"><img src="config/walls/valley.jpg"></a></td>
     <td width="33%"><a href="config/walls/wallhaven-8gk9vy.png"><img src="config/walls/wallhaven-8gk9vy.png"></a></td>
-    <td width="33%"><a href="config/walls/wallhaven-pow71p.png"><img src="config/walls/wallhaven-pow71p.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/wallhaven-pow71p.png"><img src="config/walls/wallhaven-pow71p.png"></a></td>
     <td width="33%"><a href="config/walls/wallpaperbetter.com_3840x2160_1.jpg"><img src="config/walls/wallpaperbetter.com_3840x2160_1.jpg"></a></td>
     <td width="33%"><a href="config/walls/window.jpg"><img src="config/walls/window.jpg"></a></td>
-    <td width="33%"><a href="config/walls/winter2.jpg"><img src="config/walls/winter2.jpg"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/winter10.jpeg"><img src="config/walls/winter10.jpeg"></a></td>
+    <td width="33%"><a href="config/walls/winter2.jpg"><img src="config/walls/winter2.jpg"></a></td>
     <td width="33%"><a href="config/walls/winter3.jpg"><img src="config/walls/winter3.jpg"></a></td>
+  </tr>
+  <tr>
     <td width="33%"><a href="config/walls/winter4.jpg"><img src="config/walls/winter4.jpg"></a></td>
+    <td width="33%"><a href="config/walls/winter5.jpg"><img src="config/walls/winter5.jpg"></a></td>
     <td width="33%"><a href="config/walls/winter5.png"><img src="config/walls/winter5.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/winter6.jpg"><img src="config/walls/winter6.jpg"></a></td>
     <td width="33%"><a href="config/walls/winter6.png"><img src="config/walls/winter6.png"></a></td>
-    <td width="33%"><a href="config/walls/winter.jpg"><img src="config/walls/winter.jpg"></a></td>
-    <td width="33%"><a href="config/walls/wp.jpg"><img src="config/walls/wp.jpg"></a></td>
+    <td width="33%"><a href="config/walls/winter7.png"><img src="config/walls/winter7.png"></a></td>
   </tr>
   <tr>
+    <td width="33%"><a href="config/walls/winter8.jpg"><img src="config/walls/winter8.jpg"></a></td>
+    <td width="33%"><a href="config/walls/winter9.png"><img src="config/walls/winter9.png"></a></td>
+    <td width="33%"><a href="config/walls/winter.jpg"><img src="config/walls/winter.jpg"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="config/walls/wp.jpg"><img src="config/walls/wp.jpg"></a></td>
     <td width="33%"><a href="config/walls/yosemite.jpg"><img src="config/walls/yosemite.jpg"></a></td>
 </table>

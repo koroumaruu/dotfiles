@@ -8,6 +8,10 @@ alias pkgr='sudo nala remove'
 alias src='nala search'
 alias pkgin='sudo nala install'
 
+#tmux
+alias tl='tmux ls'
+alias tr='tmux attach -t'
+
 # pkg() {
 #     if [ "$1" = "install" ]; then
 # 	shift
