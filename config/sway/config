@@ -35,7 +35,7 @@ font Pango:JetBrains mono 8
 #use swaymsg -t get_inputs for the names
 #trackpoint sensitivity
 input "2:10:TPPS/2_Elan_TrackPoint" {
-	pointer_accel 0.3
+	pointer_accel 0.2
 	accel_profile "flat"
 }
 
@@ -67,9 +67,12 @@ for_window [app_id="neovim"] opacity 0.9
    output eDP-1 scale 1
 # You can get the names of your outputs by running: swaymsg -t get_outputs
 
-bar {
-	swaybar_command waybar
-}
+# bar {
+# 	swaybar_command waybar
+# }
+
+# Second Style
+exec_always pkill waybar; waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2/style.css
 
   input type:keyboard {
       xkb_layout "us",
@@ -212,8 +215,8 @@ bindsym $mod+r mode "resize"
 
 #gaps 
 smart_gaps on
-gaps inner 8
-gaps outer 5
+gaps inner 4
+gaps outer 3
 
 #borders
 default_border pixel 2
@@ -221,7 +224,7 @@ default_floating_border pixel 1
 smart_borders on
 bindsym $mod+c border toggle 
 # client.focused #ffffff #898989 #222222 #1c1c1c
-client.focused #ffffff #9c8d97 #222222 #1c1c1c
+client.focused #ffffff #9c8d99 #222222 #1c1c1c
 client.unfocused #2F3239 #2F3239 #FFFFFF #2F3239 
 #PLEASE DONT DELETE THIS
 client.focused_inactive #2F3239 #2F3239 #2F3239 #2F3239 
