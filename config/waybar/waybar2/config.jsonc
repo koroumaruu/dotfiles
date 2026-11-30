@@ -29,7 +29,7 @@
     },
 
     "custom/seperator1": {
-	"format": "  ", 
+	"format": "  ", 
 	"interval": "once",
 	"tooltip": false
     },
