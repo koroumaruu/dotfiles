@@ -72,9 +72,8 @@ for_window [app_id="neovim"] opacity 0.9
 # }
 
 # Second Style
-bar {
-    swaybar_command waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2/style.css
-}
+exec waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2/style.css
+
 
   input type:keyboard {
       xkb_layout "us",
