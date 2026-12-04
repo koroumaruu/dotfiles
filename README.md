@@ -1,5 +1,11 @@
 # Dotfiles
 
+# How to distribute (FOR ME, RECOMMEND YOU MANUALLY SYMLINK IF YOUR NAME IS NOT KOROUMARU)
+```bash
+git clone https://github.com/koroumaruu/dotfiles.git
+cd dotfiles```
+
+
 ## Wallpapers
 
 <table>
