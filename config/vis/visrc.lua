@@ -1,7 +1,7 @@
 require('vis')
 -- theme
 vis.events.subscribe(vis.events.INIT, function()
-	vis:command("set theme base16themes/base16-3024")
+	vis:command("set theme base16themes/base16-caelus")
 end)
 
 -- actual config
