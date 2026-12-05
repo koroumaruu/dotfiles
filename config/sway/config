@@ -13,6 +13,7 @@ set $termfilemanager foot yazi
 set $editor foot nvim
 set $web firefox
 set $output foot -e concord 
+set $output2 kitty -e concord 
 
 #adds a network applet to your system tray if you have it installed (if youre using nm-applet that is, otherwise delete this line)
 exec_always --no-startup-id nm-applet &
@@ -97,6 +98,7 @@ exec waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2
     bindsym $mod+y exec $termfilemanager
     bindsym $mod+i exec $web
     bindsym $mod+o exec $output
+    bindsym $mod+Shift+Return exec $output2
     bindsym $mod+n exec $editor
 
     # Screenshots and colorpicker (Install the sway-contrib package on your distro, use hyprpicker if you need an alternative colorpicker beyond grimpicker)
@@ -239,7 +241,7 @@ client.focused_inactive #2F3239 #2F3239 #2F3239 #2F3239
     bindsym --locked XF86AudioRaiseVolume exec pactl set-sink-volume \@DEFAULT_SINK@ +5%
     bindsym --locked XF86AudioMicMute exec pactl set-source-mute \@DEFAULT_SOURCE@ toggle
     # Special keys to adjust brightness via brightnessctl
-    bindsym --locked XF86MonBrightnessDown exec brightnessctl set 10%-
-    bindsym --locked XF86MonBrightnessUp exec brightnessctl set 10%+
+    bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
+    bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
 include /etc/sway/config.d/*
