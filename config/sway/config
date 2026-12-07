@@ -12,6 +12,7 @@ set $filemanager thunar
 set $termfilemanager foot yazi
 set $editor foot nvim
 set $web firefox
+set $wall waypaper
 set $output foot -e concord 
 set $output2 kitty -e concord 
 
@@ -97,6 +98,7 @@ exec waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2
     bindsym $mod+t exec $filemanager
     bindsym $mod+y exec $termfilemanager
     bindsym $mod+i exec $web
+    bindsym $mod+u exec $wall
     bindsym $mod+o exec $output
     bindsym $mod+Shift+Return exec $output2
     bindsym $mod+n exec $editor

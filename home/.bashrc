@@ -96,7 +96,8 @@ alias rs='sudo reboot'
 
 
 
-EDITOR=nvim
+export EDITOR=nvim
+export VISUAL=nvim
 alias grep='grep --color=auto'
 # PS1='[\u@\h \W]\$ '
 PS1='   \w  '
