@@ -74,7 +74,7 @@ for_window [app_id="neovim"] opacity 0.9
 # }
 
 # Second Style
-exec waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2/style.css
+# exec waybar -c ~/.config/waybar/waybar2/config.jsonc -s ~/.config/waybar/waybar2/style.css
 
 
   input type:keyboard {
@@ -229,10 +229,10 @@ default_floating_border pixel 1
 smart_borders on
 bindsym $mod+c border toggle 
 # client.focused #ffffff #898989 #222222 #1c1c1c
-client.focused #ffffff #9c8d99 #222222 #1c1c1c
-client.unfocused #2F3239 #2F3239 #FFFFFF #2F3239 
+client.focused #ffffff #9c8d99 #222222 #1c1c1c #5c4b2e
+client.unfocused #2F3239 #2F3239 #FFFFFF #2F3239 #000000
 #PLEASE DONT DELETE THIS
-client.focused_inactive #2F3239 #2F3239 #2F3239 #2F3239 
+client.focused_inactive #2F3239 #2F3239 #2F3239 #2F3239 #000000
 
 #
 # Utilities:
