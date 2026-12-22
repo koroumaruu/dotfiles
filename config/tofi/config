@@ -1,0 +1,43 @@
+font = JetBrainsMono Nerd Font
+font-size = 12
+
+prompt-text = ">>> "
+prompt-padding = 0
+min-input-widget = 0
+cursor-style = bar
+cursor-thickness = 2
+cursor-color = #a89984
+
+# Colors 
+background-color = #0d0907
+text-color = #a89984
+prompt-color = #685D52
+input-color = #a89984
+
+# Selection bar 
+selection-color = #000000
+selection-background = #a29984
+selection-background-padding = 2, 500
+selection-background-corner-radius = 0
+selection-match-color = #ffffff
+
+# Dimensions
+width = 560
+height = 300
+border-width = 0
+outline-width = 0
+corner-radius = 0
+
+# Inner spacing/Vertical 
+padding-top = 18
+padding-bottom = 18
+padding-left = 22
+padding-right = 22
+result-spacing = 4
+num-results = 8
+horizontal = false
+
+# Behavior stuff
+drun-launch = true
+fuzzy-match = true
+hide-input = false
