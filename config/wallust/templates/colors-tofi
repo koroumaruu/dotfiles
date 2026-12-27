@@ -1,0 +1,8 @@
+background-color = {{background}}
+text-color = {{foreground}}
+prompt-color = {{color4}}
+selection-color = {{background}}
+selection-background = {{color4}}
+selection-match-color = {{color1}}
+border-color = {{color4}}
+outline-color = {{background}}

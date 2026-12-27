@@ -13,10 +13,10 @@
 	//    "left": 0,
 	//    "right": 0
 	//},
-	// "color": {
-	//     "1": "#",
-	//     "2": "#"
-	// }
+	"color": {
+	    "1": "light_red",
+	    "2": "light_red"
+	}
     },
     "display": { 
 	"separator": " "
@@ -27,61 +27,61 @@
 	{
 	"type": "OS",
 	"key": "OS > ",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"type": "Kernel",
 	"key": " |- Kernel >",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"key": " |- Age >", 
 	"type": "command", 
 	"text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days old",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	 // {
 	 // "type": "Packages",
 	 // "key": " |- Pkgs >",
 	 // "format": "{9} (dpkg)",
-	 // "keyColor": ""
+	 // "keyColor": "light_red"
 	 // },
 	"break",
 	{
 	"type": "Host",
 	"key": "Laptop >",
 	"format": "{1}",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"type": "Cpu",
 	"key": " |- CPU >",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	//{
 	//"type": "gpu",
 	//"key": " |- GPU >",
-	//"keyColor": ""
+	//"keyColor": "light_red"
 	//},
 	{
 	"type": "memory",
 	"key": " |- Memory >",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"type": "wm",
 	"key": " |- WM >",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"type": "disk",
 	"key": " |- Disk >",
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	{
 	"type": "localip",
 	"key": " |- IpAddr >", 
-	"keyColor": ""
+	"keyColor": "light_red"
 	},
 	
         "break",

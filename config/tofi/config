@@ -1,43 +1,49 @@
-font = JetBrainsMono Nerd Font
-font-size = 12
+font = Terminus(TTF)
+#font = JetBrainsMono Nerd Font
+font-size = 14
 
-prompt-text = ">>> "
-prompt-padding = 0
-min-input-widget = 0
-cursor-style = bar
-cursor-thickness = 2
-cursor-color = #a89984
+include = wallust
 
-# Colors 
-background-color = #0d0907
-text-color = #a89984
-prompt-color = #685D52
-input-color = #a89984
+# WITHOUT WALLLUST/PYWAL
+#Prompt & Cursor
+# prompt-text = "> "
+# prompt-padding = 0
+# min-input-width = 0
+# cursor-style = bar
+# cursor-thickness = 2
+# cursor-color = #d4be98
 
-# Selection bar 
-selection-color = #000000
-selection-background = #a29984
+# Colors
+# background-color = #010100
+# text-color = #c9b99b
+# prompt-color = #a89984
+# input-color = #d4be98
+
+# Selection bar
+# selection-color = #ffffff
+# selection-background = #282623
 selection-background-padding = 2, 500
 selection-background-corner-radius = 0
-selection-match-color = #ffffff
+# selection-match-color = #d4be98
 
-# Dimensions
-width = 560
-height = 300
-border-width = 0
+# Dimensions & Border (1px muted border, sharp corners)
+width = 480
+height = 370
+border-width = 1
+# border-color = #685d52
 outline-width = 0
 corner-radius = 0
 
-# Inner spacing/Vertical 
-padding-top = 18
-padding-bottom = 18
-padding-left = 22
-padding-right = 22
-result-spacing = 4
-num-results = 8
+# Inner spacing / Vertical
+padding-top = 16
+padding-bottom = 16
+padding-left = 18
+padding-right = 18
+result-spacing = 10
+num-results = 10
 horizontal = false
 
-# Behavior stuff
+# Behavior
 drun-launch = true
 fuzzy-match = true
 hide-input = false

@@ -48,13 +48,13 @@ input "2:7:SynPS/2_Synaptics_TouchPad" {
 }
 
 #turns off touchscreen because bleh
-input "8146:32773:Melfas_LGDisplay_Incell_Touch" {
+input "1267:11596:ELAN901C:00_04F3:2D4C" {
 	events disabled	
 }
 
 #effects
 for_window [app_id="kitty"] opacity 1
-for_window [app_id="foot"] opacity 1
+for_window [app_id="foot"] opacity 0.98
 for_window [app_id="neovim"] opacity 0.9
 
 # ONLY ENABLE IF YOURE USING SWAYFX FORK INSTEAD OF VANILLA SWAY OTHERWISE THESE ARE POINTLESS
@@ -225,15 +225,14 @@ gaps inner 4
 gaps outer 3
 
 #borders
-default_border pixel 3
+default_border pixel 2
 default_floating_border pixel 1
 smart_borders on
 bindsym $mod+c border toggle 
 # client.focused #ffffff #898989 #222222 #1c1c1c
-client.focused #ffffff #9c8d99 #222222 #1c1c1c #5c4b2e
-client.unfocused #2F3239 #2F3239 #FFFFFF #2F3239 #000000
-#PLEASE DONT DELETE THIS
-client.focused_inactive #2F3239 #2F3239 #2F3239 #2F3239 #000000
+client.focused 		#433e3f #111414 #ffffff #1c1c1c	#999899
+client.unfocused 	#2F3239 #171414 #FFFFFF #2F3239 #171414
+client.focused_inactive #2F3239 #171414 #aaaaaa #2F3239 #171414
 
 #
 # Utilities:

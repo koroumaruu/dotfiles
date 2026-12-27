@@ -1,7 +1,7 @@
 local lexers = vis.lexers
 
 local colors = {
-	['base00'] = '#0f0f0f', -- Default Background
+	['base00'] = '#171414', -- Default Background
 	['base01'] = '#1c1e1b', -- Lighter Background (status bars, line numbers)
 	['base02'] = '#242623', -- Subtle UI / Active Status
 	['base03'] = '#595c55', -- Comments, Invisibles

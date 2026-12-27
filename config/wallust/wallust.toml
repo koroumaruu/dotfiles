@@ -1,0 +1,45 @@
+# How the image is parse, in order to get the colors:
+# full - resized - wal - thumb -  fastresize - kmeans
+backend = "fastresize"
+
+# lab - labmixed - lch - lchmixed - salience
+color_space = "lab"
+
+
+# Use the most prominent colors in a way that makes sense, a scheme color palette:
+# dark - dark16 - darkcomp - darkcomp16
+# light - light16 - lightcomp - lightcomp16
+# harddark - harddark16 - harddarkcomp - harddarkcomp16
+# softdark - softdark16 - softdarkcomp - softdarkcomp16
+# softlight - softlight16 - softlightcomp - softlightcomp16
+# saliencedark - saliencedarkbalanced - saliencedarkdistributed - saliencedarklow (each has the 16 variations)
+# salienceligh - saliencelightbalanced - saliencelightdistributed - saliencelightlow (each has the 16 variations)
+palette = "dark"
+
+
+check_contrast = true
+
+#Change how missing colors are invented ("complementary" vs default "interpolation")
+fallback_generator = "complementary"
+
+
+# Color saturation, between [1% and 100%] (OPTIONAL, disabled by default)
+# usually something higher than 50 increases the saturation and below
+# decreases it (on a scheme with strong and vivid colors)
+# saturation = 100
+
+# Alpha value for templating, by default 100 (no other use whatsoever)
+# alpha = 100
+
+#no_hooks = true
+
+[templates]
+gtk3     = { src = 'gtk.css',             dst = '~/.config/gtk-3.0/colors.css' }
+gtk4     = { src = 'gtk.css',             dst = '~/.config/gtk-4.0/colors.css' }
+waybar = { template = "colors-waybar.css", target = "~/.config/waybar/colors-wallust.css" }
+foot = { template = "colors-foot.ini", target = "~/.config/foot/wallust" }
+tofi = { template = "colors-tofi", target = "~/.config/tofi/wallust" }
+
+[hooks]
+waybar = "pkill -SIGUSR2 waybar"
+notify = "notify-send 'Wallust' 'palette updated'"
