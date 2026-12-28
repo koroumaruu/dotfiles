@@ -1,2 +1,65 @@
 /*.thunar * {background-color: #000000}*/
-.thunar * {background-color: #121212}
+/* .thunar * {background-color: #121212} */
+
+/* OLD STYLE ^^^^^^^^ */
+
+
+
+
+/* DELETE THIS IF YOURE NOT USING WALLUST  */
+@import url("colors.css");
+
+/* Main window, menubar, toolbar, and pathbar */
+.thunar,
+.thunar menubar,
+.thunar toolbar,
+.thunar .path-bar button {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+}
+
+/* Main file/folder view area */
+.thunar .standard-view .view,
+.thunar .view {
+    background-color: @view_bg_color;
+    color: @view_fg_color;
+}
+
+/* Left shortcuts / tree sidebar */
+.thunar .sidebar,
+.thunar .sidebar .view {
+    background-color: @sidebar_bg_color;
+    color: @sidebar_fg_color;
+    border-color: @sidebar_border_color;
+}
+
+/* Right-click context menus and popovers */
+.thunar menu,
+.thunar popover {
+    background-color: @popover_bg_color;
+    color: @popover_fg_color;
+}
+
+/* Selected files, folders, and sidebar items */
+.thunar .standard-view .view:selected,
+.thunar .standard-view widget.view:selected,
+.thunar .standard-view treeview.view:selected,
+.thunar .sidebar .view:selected,
+.thunar menu menuitem:hover {
+    background-color: @accent_bg_color;
+    color: @window_fg_color;
+}
+
+/* Hover state on unselected rows/items */
+.thunar treeview.view:hover,
+.thunar .sidebar .view:hover {
+    background-color: @card_bg_color;
+}
+
+/* Statusbar at the bottom */
+.thunar statusbar {
+    background-color: @window_bg_color;
+    color: @window_fg_color;
+}
+
+

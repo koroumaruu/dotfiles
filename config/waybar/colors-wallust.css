@@ -1,0 +1,18 @@
+@define-color base00 #171414; /* background for empty tags and right modules */
+@define-color base02 #2A2727;     /* background for focused tags and middle bar */
+@define-color base03 #ECEAEC; /* Text color for Workspace and right modules */
+
+/* low priority */
+@define-color base01 #151212;
+@define-color base04 #DBD9DB;
+@define-color base05 #ECEAEC;
+@define-color base06 #DBD9DB;
+@define-color base07 #DBD9DB;
+@define-color base08 #71564C;
+@define-color base09 #71564C;
+@define-color base0A #7F7A74;
+@define-color base0B #71686F;
+@define-color base0C #C8C4C8;
+@define-color base0D #838383;
+@define-color base0E #989898;
+@define-color base0F #7F7A74;

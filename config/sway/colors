@@ -1,21 +1,11 @@
-set $wallpaper "/home/korou/dotfiles/home/walls/CUSTOMWALLS/sakuyablue.png"
-
-set $background #010405
-set $foreground #DBE7E7
-
-set $color0 #020707
-set $color1 #526665
-set $color2 #617878
-set $color3 #66807F
-set $color4 #637E7D
-set $color5 #B8C4C4
-set $color6 #B8C4C4
-set $color7 #D2DFDF
-set $color8 #879292
-set $color9 #526665
-set $color10 #617878
-set $color11 #66807F
-set $color12 #637E7D
-set $color13 #B8C4C4
-set $color14 #B8C4C4
-set $color15 #E0E6E6
+set $bg #171414
+set $fg #ECEAEC
+set $color0 #433E3F
+set $color1 #71564C
+set $color2 #71686F
+set $color3 #7F7A74
+set $color4 #838383
+set $color5 #989898
+set $color6 #C8C4C8
+set $color7 #DBD9DB
+set $color8 #999899

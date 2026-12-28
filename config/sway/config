@@ -229,10 +229,20 @@ default_border pixel 2
 default_floating_border pixel 1
 smart_borders on
 bindsym $mod+c border toggle 
-# client.focused #ffffff #898989 #222222 #1c1c1c
-client.focused 		#433e3f #111414 #ffffff #1c1c1c	#999899
-client.unfocused 	#2F3239 #171414 #FFFFFF #2F3239 #171414
-client.focused_inactive #2F3239 #171414 #aaaaaa #2F3239 #171414
+
+
+include ~/.config/sway/colors
+# Class                 Border    Background  Text    Indicator  Child_border
+client.focused          $color4   $color0     $fg     $color6    $color4
+client.focused_inactive $color0   $bg         $fg     $color0    $color0
+client.unfocused        $color0   $bg         $color8 $color0    $color0
+client.urgent           $color1   $color1     $bg     $color1    $color1
+ 
+#IF YOURE NOT USING WALLUST REMOVE THE CONFIG ABOVE
+# client.focused 	#433e3f #111414 #ffffff #1c1c1c	#999899
+# client.unfocused 	#2F3239 #171414 #FFFFFF #2F3239 #171414
+# client.focused_inactive #2F3239 #171414 #aaaaaa #2F3239 #171414
+
 
 #
 # Utilities:

@@ -1,4 +1,5 @@
-@import "./base16-default-dark.css";
+/* @import "./base16-default-dark.css"; */
+@import "./colors-wallust.css";
 @define-color red   #f7768e; 
 @define-color accent #383838;
 @define-color text #f8f8f8;
